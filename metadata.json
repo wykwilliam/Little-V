@@ -1,0 +1,6 @@
+{
+  "name": "投資達人小V 每日新聞",
+  "description": "提供每日精選國際新聞，並由AI投資達人「小V」為您即時深度點評、剖析市場影響與投資啟示。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
